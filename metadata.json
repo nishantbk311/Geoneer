@@ -1,0 +1,7 @@
+{
+  "name": "Geoneer - Modern Geospatial Solutions",
+  "description": "A high-end, interactive web application for a geospatial service company featuring AI-driven terrain analysis and data visualization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
